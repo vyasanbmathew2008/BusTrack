@@ -390,40 +390,6 @@ The improved 3NF-oriented ER design contains the following:
 | Additional Unique Constraints | 2 |
 | One-to-Many Relationships | 7 |
 
-## 11. Database Design Constraints
-
-The following SQL constraints are recommended for the ROUTE_STOP entity to maintain data integrity.
-
-### 11.1 Prevent Duplicate Stops in a Route
-
-```sql
-ALTER TABLE ROUTE_STOP
-ADD CONSTRAINT unique_route_stop
-UNIQUE (route_id, stop_id);
-```
-
-This ensures that the same stop cannot be added more than once to the same route.
-
-### 11.2 Prevent Duplicate Stop Positions
-
-```sql
-ALTER TABLE ROUTE_STOP
-ADD CONSTRAINT unique_route_stop_order
-UNIQUE (route_id, stop_order);
-```
-
-This ensures that each stop position is unique within a route.
-
-### 11.3 Nullability Considerations
-
-The following attributes allow NULL values under the described workflow:
-
-- `SUBMISSION.admin_id`: NULL when a submission has not yet been assigned to an admin.
-- `SUBMISSION.bus_id`: NULL when a student suggests a new bus.
-
-These nullable foreign keys support the submission process.
-
-**Note:** The two UNIQUE constraints are additional integrity rules. They do not independently establish 3NF. The normalization assessment depends on the functional dependencies and candidate keys.
 
 ## 12. Conclusion
 
