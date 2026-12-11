@@ -67,7 +67,7 @@ Stores information about college buses.
 | Attribute | Key | Description |
 |---|---|---|
 | `bus_id` | PK | Unique identification number of the bus |
-| `bus_name` | UNIQUE | Unique bus registration or identification number |
+| `bus_name` | — | Name assigned to the bus |
 
 The `UNIQUE` constraint prevents two bus records from having the same bus number.
 
