@@ -40,8 +40,8 @@ flowchart LR
     RS[ROUTE_STOP]
     RS --- A16(["route_stop_id PK"])
     RS --- A22(["route_id FK"])
-    RS --- A23(["stop_id FK"])
-    RS --- A24(["stop_order"])
+    RS --- A23(["stop_id FK; UNIQUE with route_id"])
+    RS --- A24(["stop_order; UNIQUE with route_id"])
 
     %% RELATIONSHIPS
     ST ---|"1"| R1{Submits}
