@@ -1,16 +1,19 @@
 # College Bus Route Management System
 
 <p align="center">
-  <strong>DATABASE MANAGEMENT SYSTEM (DBMS) PROJECT</strong><br>
-  Initial Entity Relationship Diagram Documentation
+
+**DATABASE MANAGEMENT SYSTEM (DBMS) PROJECT**
+
+*Initial Entity Relationship Diagram Documentation*
+
+![Project](https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge)
+![Database](https://img.shields.io/badge/Initial-ER-Model%20Design-green?style=for-the-badge)
+![Entities](https://img.shields.io/badge/Entities-08-orange?style=for-the-badge)
+![Relationships](https://img.shields.io/badge/Relationships-07-purple?style=for-the-badge)
+
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge" alt="College Bus Management Project"/>
-  <img src="https://img.shields.io/badge/Database-Initial%20ER%20Model-green?style=for-the-badge" alt="Initial ER Model"/>
-  <img src="https://img.shields.io/badge/Entities-08-orange?style=for-the-badge" alt="8 Entities"/>
-  <img src="https://img.shields.io/badge/Relationships-07-purple?style=for-the-badge" alt="7 Relationships"/>
-</p>
+---
 
 ## 1. Overview
 
