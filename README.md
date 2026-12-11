@@ -3,7 +3,7 @@
 
 ## Members
 
-1. [Aadinadh VN](https://github.com/aadinadhvn)
+1. [Aadinadh VN](https://github.com/aadinadh-vn)
 2. [Annjis Manoj](https://github.com/annjismanoj)
 3. [Shibin Chandran](https://github.com/shibinchandran2008)
 4. [Vyasan B Mathew](https://github.com/vyasanbmathew2008)
