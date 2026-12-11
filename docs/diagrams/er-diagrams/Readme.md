@@ -6,8 +6,7 @@ Entity Relationship (ER) Diagram Documentation</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge" alt="College Bus Management Project">
   <img src="https://img.shields.io/badge/Database-ER%20Model-green?style=for-the-badge" alt="ER Model Database">
-  <img src="https://img.shields.io/badge/Entities-08-orange?style=for-the-badge" alt="8 Entities">
-  <img src="https://img.shields.io/badge/Relationships-07-purple?style=for-the-badge" alt="7 Relationships">
+
 </p>
 
 ## ER Diagram Notation
