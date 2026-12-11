@@ -57,7 +57,7 @@ Stores information about college buses.
 | Attribute | Key | Description |
 |---|---|---|
 | `bus_id` | PK | Unique identification number of the bus |
-| `bus_number` | — | Bus registration or identification number |
+| `bus_name` | — | 	Name assigned to the bus |
 
 ### 2.4 `ROUTE`
 
