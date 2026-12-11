@@ -1,15 +1,16 @@
 # College Bus Route Management System
 
 <p align="center">
-  <strong>DATABASE MANAGEMENT SYSTEM (DBMS) PROJECT</strong><br>
-  Third Normal Form (3NF) Entity Relationship Diagram Documentation
-</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge" alt="College Bus Management Project">
-  <img src="https://img.shields.io/badge/Database-3NF%20Design-green?style=for-the-badge" alt="3NF Database Design">
-  <img src="https://img.shields.io/badge/Entities-08-orange?style=for-the-badge" alt="8 Entities">
-  <img src="https://img.shields.io/badge/Relationships-07-purple?style=for-the-badge" alt="7 Relationships">
+**DATABASE MANAGEMENT SYSTEM (DBMS) PROJECT**
+
+*Initial Entity Relationship Diagram Documentation*
+
+![Project](https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge)
+![Initial ER Model](https://img.shields.io/badge/Database-Initial_ER_Model-green?style=for-the-badge)
+![Entities](https://img.shields.io/badge/Entities-08-orange?style=for-the-badge)
+![Relationships](https://img.shields.io/badge/Relationships-07-purple?style=for-the-badge)
+
 </p>
 
 ---
