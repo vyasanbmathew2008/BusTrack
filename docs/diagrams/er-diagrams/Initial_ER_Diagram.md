@@ -1,4 +1,4 @@
-# College Bus Route Management System
+ <h1 align="center">College Bus Route Management System</h1>
 
 <p align="center">
   <strong>Initial ER Diagram</strong>
