@@ -1,0 +1,87 @@
+
+%%{init: {"flowchart": {"nodeSpacing": 18, "rankSpacing": 28, "curve": "linear"}, "theme": "base"}}%%
+flowchart LR
+
+    %% ENTITIES AND ATTRIBUTES
+    ST[STUDENT]
+    ST --- A1(["student_id PK"])
+    ST --- A2(["name"])
+
+    AD[ADMIN]
+    AD --- A3(["admin_id PK"])
+    AD --- A4(["username"])
+
+    BU[BUS]
+    BU --- A5(["bus_id PK"])
+    BU --- A6(["bus_number UNIQUE"])
+
+    RO[ROUTE]
+    RO --- A7(["route_id PK"])
+    RO --- A8(["route_name"])
+
+    SP[STOP]
+    SP --- A9(["stop_id PK"])
+    SP --- A10(["stop_name"])
+
+    SC[SCHEDULE]
+    SC --- A11(["schedule_id PK"])
+    SC --- A12(["departure_time"])
+    SC --- A17(["route_id FK"])
+    SC --- A18(["bus_id FK"])
+
+    SU[SUBMISSION]
+    SU --- A13(["submission_id PK"])
+    SU --- A14(["submission_type"])
+    SU --- A15(["status"])
+    SU --- A19(["student_id FK"])
+    SU --- A20(["admin_id FK nullable"])
+    SU --- A21(["bus_id FK nullable"])
+
+    RS[ROUTE_STOP]
+    RS --- A16(["route_stop_id PK"])
+    RS --- A22(["route_id FK"])
+    RS --- A23(["stop_id FK"])
+    RS --- A24(["stop_order"])
+
+    %% RELATIONSHIPS
+    ST ---|"1"| R1{Submits}
+    R1 ===|"M"| SU
+
+    AD ---|"1"| R2{Reviews}
+    R2 ---|"M"| SU
+
+    BU ---|"1"| R7{Referenced In}
+    R7 ===|"M"| SU
+
+    RO ---|"1"| R3{Contains}
+    R3 ===|"M"| RS
+
+    SP ---|"1"| R4{Included In}
+    R4 ===|"M"| RS
+
+    RO ---|"1"| R5{Has}
+    R5 ===|"M"| SC
+
+    BU ---|"1"| R6{Assigned To}
+    R6 ===|"M"| SC
+
+    %% COLORS
+    classDef student fill:#ffcdd2,stroke:#e53955,color:#111
+    classDef admin fill:#e1bee7,stroke:#8e44ad,color:#111
+    classDef bus fill:#ffe082,stroke:#f9a825,color:#111
+    classDef route fill:#bbdefb,stroke:#1976d2,color:#111
+    classDef stop fill:#b2dfdb,stroke:#009688,color:#111
+    classDef other fill:#dcedc8,stroke:#43a047,color:#111
+    classDef submission fill:#e1bee7,stroke:#7e57c2,color:#111
+    classDef relation fill:#f3d5f5,stroke:#9c27b0,color:#111
+    classDef attribute fill:#fff9c4,stroke:#b5a642,color:#111
+
+    class ST student
+    class AD admin
+    class BU bus
+    class RO route
+    class SP stop
+    class SC,RS other
+    class SU submission
+    class R1,R2,R3,R4,R5,R6,R7 relation
+    class A1,A2,A3,A4,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14,A15,A16,A17,A18,A19,A20,A21,A22,A23,A24 attribute
