@@ -1,4 +1,3 @@
-
 %%{init: {"flowchart": {"nodeSpacing": 18, "rankSpacing": 28, "curve": "linear"}, "theme": "base"}}%%
 flowchart LR
 
@@ -37,22 +36,22 @@ flowchart LR
 
     %% RELATIONSHIPS
     ST ---|"1"| R1{Submits}
-    R1 ---|"M"| SU
+    R1 ===|"M"| SU
 
     AD ---|"1"| R2{Reviews}
     R2 ---|"M"| SU
 
     RO ---|"1"| R3{Contains}
-    R3 ---|"M"| RS
+    R3 ===|"M"| RS
 
     SP ---|"1"| R4{Included In}
-    R4 ---|"M"| RS
+    R4 ===|"M"| RS
 
     RO ---|"1"| R5{Has}
-    R5 ---|"M"| SC
+    R5 ===|"M"| SC
 
     BU ---|"1"| R6{Assigned To}
-    R6 ---|"M"| SC
+    R6 ===|"M"| SC
 
     %% COLORS
     classDef student fill:#ffcdd2,stroke:#e53955,color:#111
