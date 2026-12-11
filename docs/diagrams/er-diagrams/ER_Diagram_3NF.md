@@ -15,7 +15,7 @@
 
 ---
 
-## 1. Overview
+## 1. Introduction
 
 The **College Bus Route Management System** is designed to help students access college transportation information, including bus routes, stops, departure timings, and assigned buses.
 
@@ -67,7 +67,7 @@ Stores information about college buses.
 | Attribute | Key | Description |
 |---|---|---|
 | `bus_id` | PK | Unique identification number of the bus |
-| `bus_number` | UNIQUE | Unique bus registration or identification number |
+| `bus_name` | UNIQUE | Unique bus registration or identification number |
 
 The `UNIQUE` constraint prevents two bus records from having the same bus number.
 
