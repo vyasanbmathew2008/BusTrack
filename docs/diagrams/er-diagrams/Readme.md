@@ -1,4 +1,4 @@
- <h1 align="center">College Bus Route Management System</h1>
+<h1 align="center">College Bus Route Management System</h1>
 
 <p align="center">
   <strong>Database Management System (DBMS) Project</strong><br>
@@ -9,8 +9,10 @@
   <img src="https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge" alt="College Bus Management Project">
   <img src="https://img.shields.io/badge/Database-ER%20Model-green?style=for-the-badge" alt="ER Model Database">
 </p>
+
 ---
-## 2. Introduction
+
+## 1. Introduction
 
 The College Bus Route Management System is designed to simplify the management of college transportation facilities.
 
@@ -21,7 +23,8 @@ The administrator manages transportation details and reviews student submissions
 This document explains the database structure through its entities, attributes, primary keys, foreign keys, relationships, and cardinalities.
 
 ---
-## 1. ER Diagram Notation
+
+## 2. ER Diagram Notation
 
 The following symbols are used in the Entity Relationship Diagram:
 
