@@ -23,7 +23,7 @@ The administrator manages transportation details and reviews student submissions
 This document explains the database structure through its entities, attributes, primary keys, foreign keys, relationships, and cardinalities.
 
 ---
-## 01. Entity Relationship Diagrams
+## 02. ER Diagrams
 | Diagram | Description | Documentation |
 |:---|:---|:---:|
 | **Initial ER Diagram** | Original database structure with entities, attributes, and relationships. | [![GitHub](https://img.shields.io/badge/GitHub-View%20Documentation-181717?style=for-the-badge&logo=github&logoColor=white)](./Initial_ER_Diagram.md) |
@@ -31,7 +31,7 @@ This document explains the database structure through its entities, attributes, 
 
 ---
 
-## 2. ER Diagram Notation
+## 3. ER Diagram Notation
 
 The following symbols are used in the Entity Relationship Diagram:
 
