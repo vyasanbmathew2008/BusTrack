@@ -1,4 +1,4 @@
-< h1 align="center">College Bus Route Management System</h1>
+# College Bus Route Management System
 
 <p align="center">
   <strong>DATABASE MANAGEMENT SYSTEM (DBMS) PROJECT</strong><br>
@@ -6,52 +6,46 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=flat-square" alt="Project">
-  <img src="https://img.shields.io/badge/Documentation-ER%20Diagrams-green?style=flat-square" alt="Documentation">
-  <img src="https://img.shields.io/badge/Models-02-orange?style=flat-square" alt="Two Models">
+  <img src="https://img.shields.io/badge/PROJECT-College%20Bus%20Management-blue?style=for-the-badge" alt="Project">
+  <img src="https://img.shields.io/badge/DOCUMENTATION-ER%20DIAGRAMS-green?style=for-the-badge" alt="Documentation">
+  <img src="https://img.shields.io/badge/MODELS-02-orange?style=for-the-badge" alt="Models">
 </p>
 
 ---
 
 ## Database Design Documentation
 
-This directory contains the ER diagrams and supporting documentation for the College Bus Route Management System.
+Explore the database design models and their corresponding documentation.
 
 ### 01. Entity Relationship Diagrams
 
 | Diagram | Description | Documentation |
 |:---|:---|:---:|
-| **Initial ER Diagram** | Original database structure showing the main entities, attributes, and relationships. | [<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="22" alt="GitHub">](./Initial_ER_Diagram.md) |
-| **3NF ER Diagram** | Refined database structure designed towards Third Normal Form (3NF). | [<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="22" alt="GitHub">](./ER_Diagram_3NF.md) |
+| **Initial ER Diagram** | Original database structure with entities, attributes, and relationships. | [![GitHub](https://img.shields.io/badge/GitHub-View%20Documentation-181717?style=for-the-badge&logo=github&logoColor=white)](./Initial_ER_Diagram.md) |
+| **3NF ER Diagram** | Normalized database structure designed to satisfy Third Normal Form (3NF). | [![GitHub](https://img.shields.io/badge/GitHub-View%20Documentation-181717?style=for-the-badge&logo=github&logoColor=white)](./ER_Diagram_3NF.md) |
 
 ### 02. Mermaid Source Files
 
-The following files contain the Mermaid code used to create the ER diagrams.
-
-| Source File | Description | View |
+| Source File | Description | Source |
 |:---|:---|:---:|
-| `Initial_ER_Diagram.mmd` | Initial ER diagram source code | [<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="22" alt="GitHub">](./Initial_ER_Diagram.mmd) |
-| `ER_Diagram_3NF.mmd` | 3NF ER diagram source code | [<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="22" alt="GitHub">](./ER_Diagram_3NF.mmd) |
+| `Initial_ER_Diagram.mmd` | Initial ER diagram source code | [![GitHub](https://img.shields.io/badge/GitHub-View%20Source-181717?style=flat&logo=github&logoColor=white)](./Initial_ER_Diagram.mmd) |
+| `ER_Diagram_3NF.mmd` | 3NF ER diagram source code | [![GitHub](https://img.shields.io/badge/GitHub-View%20Source-181717?style=flat&logo=github&logoColor=white)](./ER_Diagram_3NF.mmd) |
 
 ### 03. Diagram Images
 
 | Directory | Description | View |
 |:---|:---|:---:|
-| `img/` | Exported ER diagram images | [<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="22" alt="GitHub">](./img/) |
+| `img/` | Exported ER diagram images | [![GitHub](https://img.shields.io/badge/GitHub-View%20Images-181717?style=flat&logo=github&logoColor=white)](./img/) |
 
 ---
 
 ## Database Design Process
 
 <p align="center">
-  <strong>Initial ER Model</strong>
-  <br>
-  ↓
-  <br>
-  <strong>Normalization</strong>
-  <br>
-  ↓
-  <br>
+  <strong>Initial ER Model</strong><br>
+  ↓<br>
+  <strong>Normalization</strong><br>
+  ↓<br>
   <strong>3NF ER Model</strong>
 </p>
 
@@ -59,5 +53,5 @@ The following files contain the Mermaid code used to create the ER diagrams.
 
 <p align="center">
   <strong>College Bus Route Management System</strong><br>
-  Database Management Systems (DBMS) Project
+  Database Management System (DBMS) Project
 </p>
