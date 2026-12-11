@@ -15,7 +15,7 @@
 
 ---
 
-## 1. Overview
+## 1. Introduction
 
 The initial Entity Relationship (ER) diagram represents the database structure of the College Bus Route Management System.
 
