@@ -4,7 +4,7 @@
 
 **DATABASE MANAGEMENT SYSTEM (DBMS) PROJECT**
 
-*Initial Entity Relationship Diagram Documentation*
+*Third Normal Form (3NF) Entity Relationship Diagram Documentation*
 
 ![Project](https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge)
 ![Initial ER Model](https://img.shields.io/badge/Database-3NF%20Design-green?style=for-the-badge)
