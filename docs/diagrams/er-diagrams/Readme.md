@@ -24,6 +24,13 @@ This document explains the database structure through its entities, attributes, 
 
 ---
 
+| Diagram | Description | Documentation |
+|:---|:---|:---:|
+| **Initial ER Diagram** | Original database structure with entities, attributes, and relationships. | [![GitHub](https://img.shields.io/badge/GitHub-View%20Documentation-181717?style=for-the-badge&logo=github&logoColor=white)](./Initial_ER_Diagram.md) |
+| **3NF ER Diagram** | Normalized database structure designed to satisfy Third Normal Form (3NF). | [![GitHub](https://img.shields.io/badge/GitHub-View%20Documentation-181717?style=for-the-badge&logo=github&logoColor=white)](./ER_Diagram_3NF.md) |
+
+---
+
 ## 2. ER Diagram Notation
 
 The following symbols are used in the Entity Relationship Diagram:
