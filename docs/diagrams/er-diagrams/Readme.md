@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge" alt="College Bus Management Project">
   <img src="https://img.shields.io/badge/Database-ER%20Model-green?style=for-the-badge" alt="ER Model Database">
 </p>
+---
 ## 2. Introduction
 
 The College Bus Route Management System is designed to simplify the management of college transportation facilities.
