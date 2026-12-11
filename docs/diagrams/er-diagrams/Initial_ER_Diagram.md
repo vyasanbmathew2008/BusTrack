@@ -7,7 +7,7 @@
 *Initial Entity Relationship Diagram Documentation*
 
 ![Project](https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge)
-![Initial ER Model](https://img.shields.io/badge/Initial_ER_Model-green?style=for-the-badge)
+![Initial ER Model](https://img.shields.io/badge/Database-Initial_ER_Model-green?style=for-the-badge)
 ![Entities](https://img.shields.io/badge/Entities-08-orange?style=for-the-badge)
 ![Relationships](https://img.shields.io/badge/Relationships-07-purple?style=for-the-badge)
 
