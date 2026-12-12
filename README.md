@@ -22,3 +22,10 @@
 The College Bus Route Management System helps students view bus routes, stops, timings, and assigned buses. Students can search routes, suggest new buses, and request edits to existing bus information. Admin reviews and approves or rejects submissions and manages routes, stops, and schedules.
 
 ### 1. Database Design
+
+### ER Diagrams
+
+| Diagram | Description | Documentation |
+|:---|:---|:---:|
+| **Initial ER Diagram** | Original database structure with entities, attributes, and relationships. | [![GitHub](https://img.shields.io/badge/GitHub-View%20Documentation-181717?style=for-the-badge&logo=github&logoColor=white)](./Initial_ER_Diagram.md) |
+| **3NF ER Diagram** | Normalized database structure designed to satisfy Third Normal Form (3NF). | [![GitHub](https://img.shields.io/badge/GitHub-View%20Documentation-181717?style=for-the-badge&logo=github&logoColor=white)](./ER_Diagram_3NF.md) |
