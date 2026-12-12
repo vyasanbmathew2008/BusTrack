@@ -1,8 +1,7 @@
 
 <h1 align="center">College Bus Route Management System</h1>
 
-<p align="center"><strong>Database Management System (DBMS) Project</strong><br>
-Entity Relationship (ER) Diagram Documentation</p>
+<p align="center"><strong>Database Management System (DBMS) Project</strong></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project-College%20Bus%20Management-blue?style=for-the-badge" alt="College Bus Management Project">
